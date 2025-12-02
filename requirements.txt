@@ -1,0 +1,21 @@
+# Requirements for Churn Prediction Project
+
+# Deep Learning Frameworks
+tensorflow>=2.15.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data manipulation
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Machine Learning
+scikit-learn>=1.5.0
+imbalanced-learn>=0.12.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utils
+tqdm>=4.67.0
